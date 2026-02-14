@@ -1,80 +1,153 @@
 {
   "enable_development_mode": false,
-  "company_name": "Tyska Alexander Orthodontics",
-  "domain": "taortho.com",
-  "email": "info@mandtortho.com",
+  "company_name": "Meyer & Dana Orthodontics",
+  "domain": "meyerdanabraces.com",
+  "email": "info@meyerdanabraces.com",
   "phone": {
-    "number": "(716) 759-8323",
-    "href": "tel:+17167598323",
-    "aria": "7 1 6, 7 5 9, 8 3 2 3"
+    "number": "(605) 343-1500",
+    "href": "tel:+16053431500",
+    "aria": "6 0 5, 3 4 3, 1 5 0 0"
   },
   "location": [
     {
-      "title": "Clarence Office",
+      "title": "Rapid City — Jackson Blvd",
       "address": {
-        "street": "9650 Main Street",
+        "street": "2620 Jackson Blvd.",
         "suite": "",
-        "city_state": "Clarence, NY 14031",
+        "city_state": "Rapid City, SD 57702",
         "coordinates": {
-          "longitude": "-78.6314355",
-          "latitude": "42.9736638"
+          "longitude": "-103.2625999",
+          "latitude": "44.0700270"
         }
       },
       "phone": {
-        "number": "(716) 759-8323",
-        "href": "tel:+17167598323"
+        "number": "(605) 343-1500",
+        "href": "tel:+16053431500"
       },
-      "email": "info@mandtortho.com",
+      "email": "info@meyerdanabraces.com",
       "hours": [
         {
-          "day": "Monday",
-          "time": "8:30 am \t6:30 pm"
-        },
-        {
-          "day": "Tuesday",
-          "time": "8:30 am \t6:30 pm"
-        },
-        {
-          "day": "Wednesday",
-          "time": "8:00 am \t11:30 am"
-        },
-        {
-          "day": "Thursday",
-          "time": "8:00 am \t6:00 pm"
-        },
-        {
-          "day": "Friday",
-          "time": "8:00 am \t11:30 am"
+          "day": "Mon–Fri",
+          "time": "8:00am - 5:00pm"
         }
       ],
       "directions_link": {
-        "href": "https://www.google.com/maps/search/?api=1&query=9650+Main+St+Clarence+NY+14031",
+        "href": "https://www.google.com/maps/search/?api=1&query=2620+Jackson+Blvd+Rapid+City+SD+57702",
         "label": "Get Directions"
       },
       "special_note": ""
     },
     {
-      "title": "Tonawanda Office",
+      "title": "Rapid City — Rushmore Crossing",
       "address": {
-        "street": "1077 Delaware Rd",
+        "street": "1165 Eglin St.",
         "suite": "",
-        "city_state": "Tonawanda, NY 14223",
+        "city_state": "Rapid City, SD 57701",
         "coordinates": {
-          "longitude": "-78.8730228",
-          "latitude": "42.9901241"
+          "longitude": "-103.1975096",
+          "latitude": "44.1009818"
         }
       },
       "phone": {
-        "number": "(716) 875-0405",
-        "href": "tel:+17168750405"
+        "number": "(605) 343-1500",
+        "href": "tel:+16053431500"
       },
-      "email": "info@mandtortho.com",
-      "hours": [],
+      "email": "info@meyerdanabraces.com",
+      "hours": [
+        {
+          "day": "Hours",
+          "time": "Call for hours"
+        }
+      ],
       "directions_link": {
-        "href": "https://www.google.com/maps/search/?api=1&query=1077+Delaware+Rd+Tonawanda+NY+14223",
+        "href": "https://www.google.com/maps/search/?api=1&query=1165+Eglin+St+Rapid+City+SD+57701",
+        "label": "Get Directions"
+      },
+      "special_note": "Rushmore Crossing satellite office"
+    },
+    {
+      "title": "Spearfish",
+      "address": {
+        "street": "220 Ryan Rd.",
+        "suite": "",
+        "city_state": "Spearfish, SD 57783",
+        "coordinates": {
+          "longitude": "-103.8592720",
+          "latitude": "44.5012064"
+        }
+      },
+      "phone": {
+        "number": "(605) 717-2722",
+        "href": "tel:+16057172722"
+      },
+      "email": "info@meyerdanabraces.com",
+      "hours": [
+        {
+          "day": "Hours",
+          "time": "Call for hours"
+        }
+      ],
+      "directions_link": {
+        "href": "https://www.google.com/maps/search/?api=1&query=220+Ryan+Rd+Spearfish+SD+57783",
         "label": "Get Directions"
       },
       "special_note": ""
+    },
+    {
+      "title": "Pierre (Satellite)",
+      "address": {
+        "street": "603 E Sioux Ave.",
+        "suite": "",
+        "city_state": "Pierre, SD 57501",
+        "coordinates": {
+          "longitude": "-100.3471678",
+          "latitude": "44.3625808"
+        }
+      },
+      "phone": {
+        "number": "(605) 343-1500",
+        "href": "tel:+16053431500"
+      },
+      "email": "info@meyerdanabraces.com",
+      "hours": [
+        {
+          "day": "Hours",
+          "time": "Call for hours"
+        }
+      ],
+      "directions_link": {
+        "href": "https://www.google.com/maps/search/?api=1&query=603+E+Sioux+Ave+Pierre+SD+57501",
+        "label": "Get Directions"
+      },
+      "special_note": "Pierre satellite office"
+    },
+    {
+      "title": "Gillette, WY (Listing)",
+      "address": {
+        "street": "2670 Oakcrest Drive",
+        "suite": "",
+        "city_state": "Gillette, WY 82718",
+        "coordinates": {
+          "longitude": "-105.5309333",
+          "latitude": "44.2700084"
+        }
+      },
+      "phone": {
+        "number": "(307) 257-8029",
+        "href": "tel:+13072578029"
+      },
+      "email": "info@meyerdanabraces.com",
+      "hours": [
+        {
+          "day": "Hours",
+          "time": "Call for hours"
+        }
+      ],
+      "directions_link": {
+        "href": "https://www.google.com/maps/search/?api=1&query=2670+Oakcrest+Drive+Gillette+WY+82718",
+        "label": "Get Directions"
+      },
+      "special_note": "Gillette listing"
     }
   ],
   "typography": [
@@ -94,28 +167,28 @@
     "content_alignment": "right",
     "links": [
       {
-        "icon": "tooth-two-v1",
-        "text": "9650 Main Street, Clarence, NY 14031",
-        "href": "https://www.google.com/maps/search/?api=1&query=9650+Main+St+Clarence+NY+14031",
-        "label": "View 9650 Main Street, Clarence, NY 14031 on google maps",
+        "icon": "tooth-two-v2",
+        "text": "2620 Jackson Blvd., Rapid City, SD 57702",
+        "href": "https://www.google.com/maps/search/?api=1&query=2620+Jackson+Blvd+Rapid+City+SD+57702",
+        "label": "View 2620 Jackson Blvd., Rapid City, SD 57702 on Google Maps",
         "new_window": true
       },
       {
         "icon": "phone",
-        "text": "(716) 759-8323",
-        "href": "tel:+17167598323",
-        "label": "Call 7 1 6. 7 5 9. 8 3 2 3.",
+        "text": "(605) 343-1500",
+        "href": "tel:+16053431500",
+        "label": "Call (605) 343-1500",
         "new_window": false
       }
     ],
     "announcement": {
-      "icon": "tooth-two-v2",
-      "label": "",
-      "text": "",
-      "mobile_text": "",
+      "icon": "phone",
+      "label": "Schedule your free consultation",
+      "text": "Schedule your free consultation at any Meyer & Dana Orthodontics location.",
+      "mobile_text": "Schedule a free consult",
       "modal": {
-        "title": "",
-        "text": ""
+        "title": "Schedule a Free Consultation",
+        "text": "Start your smile story with a free consultation. We’ll review your needs, take digital records, and discuss personalized treatment and financing options."
       }
     }
   },
@@ -129,10 +202,10 @@
           "label": "Schedule Consultation",
           "aria_label": "Schedule a consultation",
           "href": "",
-          "path": "/contact",
-          "hash": "#form",
+          "path": "/free-consult",
+          "hash": "",
           "external": false,
-          "include_icon": true,
+          "include_icon": false,
           "icon": "tooth-two-v2",
           "color": "primary"
         }
@@ -150,7 +223,15 @@
   "footer": {
     "social_media": [
       {
-        "href": "https://www.youtube.com/channel/UC1pgQhnbNQ7Mf0xFm_2KF-g",
+        "href": "https://www.facebook.com/MeyerDanaBraces/",
+        "icon": "facebook"
+      },
+      {
+        "href": "https://www.instagram.com/MeyerDanaOrthodontics",
+        "icon": "instagram"
+      },
+      {
+        "href": "https://www.youtube.com/watch?v=yeKdQ3hWWpY",
         "icon": "youtube"
       }
     ],
@@ -158,12 +239,12 @@
   },
   "enable_popup": false,
   "popup": {
-    "title": "",
+    "title": "Welcome to Meyer & Dana Orthodontics",
     "text": "",
     "image": {
-      "src": "",
+      "src": "https://meyerdanaortho.wpengine.com/wp-content/uploads/2022/09/logo.png",
       "webp": "",
-      "alt": "",
+      "alt": "Meyer & Dana Orthodontics logo",
       "aria_hidden": false,
       "bgColor": "",
       "imageBackground": false,
@@ -171,7 +252,9 @@
       "objectPosition": "",
       "forceAlt": "",
       "loading_mask": "",
-      "image_selection_hints": null
+      "image_selection_hints": {
+        "context_category": "About Hero"
+      }
     }
   }
 }
